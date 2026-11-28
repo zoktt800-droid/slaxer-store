@@ -1,0 +1,14 @@
+name = "slaxer-store"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "slaxer-db"
+database_id = "372ef618-51e4-41d7-a86f-f197fb05d8bb"
+
+[vars]
+ADMIN_ID = "6449880399"
+BOT_USERNAME = "your_bot_username"
+WEBAPP_URL = "https://YOUR-SITE.netlify.app"
+ALLOWED_ORIGIN = "https://YOUR-SITE.netlify.app"
